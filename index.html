@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshul | Cloud & Cybersecurity Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">ANSHUL<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Header Section (No Profile Text) -->
+    <header id="hero" class="hero-section">
+        <div class="container hero-content">
+            <span class="subtitle">Cloud Computing Enthusiast</span>
+            <h1>Anshul<span class="highlight">.</span></h1>
+            
+            <div class="contact-grid">
+                <p>
+                    <a href="mailto:anshulgarg9801@gmail.com">
+                        <i class="fas fa-envelope"></i> anshulgarg9801@gmail.com</a></p>
+                        <p>
+                            <a href="tel:+917015130821">
+                                <i class="fas fa-phone"></i> +91 70151 30821
+                            </a>
+                        </p>
+                        <p>
+                            <i class="fas fa-map-marker-alt"></i> Ganaur, Haryana
+                        </p>
+            </div>
+
+            <div class="action-btns">
+                <!-- Direct verbatim link to your resume file -->
+                <a href="RESUME (ANSHUL).pdf" download="RESUME (ANSHUL).pdf" class="btn primary-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+                <a href="mailto:anshulgarg9801@gmail.com" class="btn secondary-btn">Get In Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Education Section -->
+    <section id="education" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2026</div>
+                    <div class="timeline-content">
+                        <h3>BCA (Cloud Technology & Information Security)</h3>
+                        <p class="institution">PIET, Kurukshetra University</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022</div>
+                    <div class="timeline-content">
+                        <h3>Secondary Education (XII)</h3>
+                        <p class="institution">JP DAV Public School, CBSE | 72%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2020</div>
+                    <div class="timeline-content">
+                        <h3>Matriculation (X)</h3>
+                        <p class="institution">JP DAV Public School, CBSE | 79%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Internships Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="card-grid">
+                <div class="card card-accent-blue">
+                    <div class="card-header">
+                        <i class="fas fa-shield-alt card-icon"></i>
+                        <h3>Cyber Security Intern</h3>
+                        <p class="company">Placemantra</p>
+                    </div>
+                    <ul class="card-body">
+                        <li>Built a ransomware simulation project to demonstrate malicious encryption attacks in a controlled environment.</li>
+                        <li>Implemented file encryption and decryption mechanisms using Python to study prevention techniques.</li>
+                        <li>Analyzed cybersecurity concepts such as malware execution, data protection, and encryption algorithms.</li>
+                    </ul>
+                </div>
+                <div class="card card-accent-green">
+                    <div class="card-header">
+                        <i class="fas fa-chart-bar card-icon"></i>
+                        <h3>Data Science Intern</h3>
+                        <p class="company">BrainHub</p>
+                    </div>
+                    <ul class="card-body">
+                        <li>Developed an IPL Score Predictor project using Python and machine learning to estimate match scores.</li>
+                        <li>Performed data preprocessing, exploratory data analysis (EDA), and feature engineering on cricket datasets.</li>
+                        <li>Applied predictive modeling techniques to improve accuracy and analyze performance trends.</li>
+                        <li>Utilized Python libraries such as Pandas, NumPy, Matplotlib, and Scikit-learn.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section with View Option -->
+    <section id="projects" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>IPL Score Predictor</h3>
+                        <p>Built a machine learning-based IPL Score Predictor using Ridge Regression on historical ball-by-ball IPL datasets. Designed an interactive Streamlit dashboard with real-time input validation.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Machine Learning</span><span>Streamlit</span>
+                        </div>
+                    </div>
+                    <!-- Replace placeholders with your screenshot paths later -->
+                    <button class="view-project-btn" data-project="ipl" data-images='["https://via.placeholder.com/600x400?text=IPL+Dashboard+1", "https://via.placeholder.com/600x400?text=IPL+Metrics+2"]'>
+                        <i class="fas fa-image"></i> View Project Screenshots
+                    </button>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Blockchain Voting System</h3>
+                        <p>Developed a secure Voting System using Solidity smart contracts to enable transparent, tamper-proof digital voting on the Ethereum blockchain. Integrated MetaMask for wallet authentication.</p>
+                        <div class="tags">
+                            <span>Solidity</span><span>Blockchain</span><span>MetaMask</span>
+                        </div>
+                    </div>
+                    <button class="view-project-btn" data-project="blockchain" data-images='["https://via.placeholder.com/600x400?text=Blockchain+Auth", "https://via.placeholder.com/600x400?text=Voting+Interface"]'>
+                        <i class="fas fa-image"></i> View Project Screenshots
+                    </button>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Ransomware Simulator</h3>
+                        <p>Developed a Ransomware Simulator in Python for cybersecurity awareness and educational purposes, demonstrating file encryption and decryption workflows in a secure environment.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Cybersecurity</span><span>Cryptography</span>
+                        </div>
+                    </div>
+                    <button class="view-project-btn" data-project="ransomware" data-images='["https://via.placeholder.com/600x400?text=Encryption+Console", "https://via.placeholder.com/600x400?text=Decryption+Keys"]'>
+                        <i class="fas fa-image"></i> View Project Screenshots
+                    </button>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Movie Recommendation System</h3>
+                        <p>Developed a Movie Recommendation System using Python and machine learning techniques to suggest personalized content based on user preferences and similarity analysis.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Machine Learning</span><span>Data Science</span>
+                        </div>
+                    </div>
+                    <button class="view-project-btn" data-project="movie" data-images='["https://via.placeholder.com/600x400?text=Recommendations+Output"]'>
+                        <i class="fas fa-image"></i> View Project Screenshots
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>Core Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Microsoft Azure Cloud</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Networking Fundamentals</span>
+                        <span class="skill-tag">Cyber Security Fundamentals</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Libraries & Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Matplotlib</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox/Modal for Project View Feature -->
+    <div id="projectModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-content-wrapper">
+            <div class="modal-gallery" id="modalGallery">
+                <!-- Screenshots injected dynamically via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Anshul. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
